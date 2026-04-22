@@ -1,0 +1,22 @@
+2026-04-22 15:27:19,014 - Placing MARKET order: BTCUSDT
+2026-04-22 15:27:19,231 - Response: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2026-04-22 15:31:36,448 - Placing MARKET order: BTCUSDT
+2026-04-22 15:31:36,659 - Response: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2026-04-22 15:31:44,865 - Placing LIMIT order: BTCUSDT
+2026-04-22 15:31:45,097 - Response: {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2026-04-22 15:46:12,041 - Placing MARKET order: BTCUSDT
+2026-04-22 15:46:12,245 - Response: {'code': -1021, 'msg': "Timestamp for this request was 1000ms ahead of the server's time."}
+2026-04-22 15:47:01,347 - Placing LIMIT order: BTCUSDT
+2026-04-22 15:47:02,612 - Response: {'code': -1021, 'msg': "Timestamp for this request was 1000ms ahead of the server's time."}
+2026-04-22 15:49:20,597 - Placing MARKET order: BTCUSDT
+2026-04-22 15:49:21,021 - Response: {'orderId': 13060992658, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'wWL8YlIb7t4km5Muo9r9KA', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776853062220}
+2026-04-22 15:51:39,828 - Placing MARKET order: BTCUSDT
+2026-04-22 15:51:40,232 - Response: {'orderId': 13060998752, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'tZolqRQdSUSjnZYocBdiz8', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776853201435}
+2026-04-22 15:51:54,428 - Placing LIMIT order: BTCUSDT
+2026-04-22 15:51:54,813 - Response: {'code': -4024, 'msg': "Limit price can't be lower than 74075.71."}
+2026-04-22 15:53:57,912 - Placing LIMIT order: BTCUSDT
+2026-04-22 15:53:58,309 - Response: {'orderId': 13061004546, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': '594XjA1adHCPo4f21BKTif', 'price': '80000.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776853339515}
+2026-04-22 15:59:06,110 - Placing MARKET order: BTCUSDT
+2026-04-22 15:59:06,602 - Response: {'orderId': 13061017207, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'K33lbLB4jeo8pg3yfJPU8H', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776853647771}
+2026-04-22 15:59:14,308 - Placing LIMIT order: BTCUSDT
+2026-04-22 15:59:14,669 - Response: {'orderId': 13061017574, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'gGHrm0ceTnaQshH9apCY07', 'price': '80000.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1776853655879}
